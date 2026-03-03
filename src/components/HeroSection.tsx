@@ -3,7 +3,7 @@ import profilePhoto from "@/assets/profile-photo.png";
 
 const HeroSection = () => {
   return (
-    <section className="min-h-[80vh] flex items-center">
+    <section id="about" className="min-h-[80vh] flex items-center pt-14">
       <div className="container max-w-4xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-center gap-10 md:gap-16">
           <div className="shrink-0">

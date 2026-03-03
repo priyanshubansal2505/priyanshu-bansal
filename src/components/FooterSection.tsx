@@ -2,7 +2,7 @@ import { Mail, Linkedin } from "lucide-react";
 
 const FooterSection = () => {
   return (
-    <footer className="py-16 border-t border-border">
+    <footer id="contact" className="py-16 border-t border-border scroll-mt-14">
       <div className="container max-w-4xl mx-auto px-6 text-center">
         <h2 className="text-3xl md:text-4xl font-serif mb-4">Let's Connect</h2>
         <p className="text-muted-foreground mb-8 max-w-md mx-auto">

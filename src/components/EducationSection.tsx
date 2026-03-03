@@ -22,7 +22,7 @@ const awards = [
 
 const EducationSection = () => {
   return (
-    <section className="py-24">
+    <section id="education" className="py-24 scroll-mt-14">
       <div className="container max-w-4xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-serif mb-16">Education & Awards</h2>
 
