@@ -27,7 +27,7 @@ const certifications = [
 
 const SkillsSection = () => {
   return (
-    <section className="py-24 bg-secondary">
+    <section id="skills" className="py-24 bg-secondary scroll-mt-14">
       <div className="container max-w-4xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-serif mb-16">Skills & Certifications</h2>
 

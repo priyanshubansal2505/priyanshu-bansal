@@ -47,7 +47,7 @@ const experiences = [
 
 const ExperienceSection = () => {
   return (
-    <section className="py-24">
+    <section id="experience" className="py-24 scroll-mt-14">
       <div className="container max-w-4xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-serif mb-16">Experience</h2>
         <div className="space-y-14">
