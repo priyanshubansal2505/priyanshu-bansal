@@ -1,4 +1,5 @@
-import { Mail, Linkedin, Phone, MapPin } from "lucide-react";
+import { Mail, Linkedin, Phone, MapPin, Download } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import profilePhoto from "@/assets/profile-photo.png";
 
 const HeroSection = () => {
@@ -25,6 +26,14 @@ const HeroSection = () => {
               graphic design, generative AI, and prompt engineering. Building brands through 
               strategy, creativity, and technology.
             </p>
+            <div className="flex flex-wrap items-center gap-4 mb-6">
+              <Button asChild variant="outline" size="sm">
+                <a href="/resume.pdf" download>
+                  <Download className="w-4 h-4" />
+                  Download Resume
+                </a>
+              </Button>
+            </div>
             <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
               <a
                 href="mailto:priyanshubansal3031@gmail.com"
