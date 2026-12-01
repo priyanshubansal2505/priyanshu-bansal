@@ -1,0 +1,1 @@
+Public portfolio reads may use the client only for published records; analytics writes must use a validating Edge Function because browser credentials are public and event input is untrusted.

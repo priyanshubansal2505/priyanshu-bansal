@@ -14,7 +14,148 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      project_skills: {
+        Row: {
+          display_order: number
+          project_id: string
+          skill_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          display_order?: number
+          project_id: string
+          skill_id: string
+        }
+        Update: {
+          display_order?: number
+          project_id?: string
+          skill_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "project_skills_project_id_fkey"
+            columns: ["project_id"]
+            isOneToOne: false
+            referencedRelation: "projects"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "project_skills_skill_id_fkey"
+            columns: ["skill_id"]
+            isOneToOne: false
+            referencedRelation: "skills"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      projects: {
+        Row: {
+          category: string
+          created_at: string
+          description: string
+          display_order: number
+          external_url: string | null
+          id: string
+          image_path: string | null
+          is_published: boolean
+          slug: string
+          title: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          category: string
+          created_at?: string
+          description: string
+          display_order?: number
+          external_url?: string | null
+          id?: string
+          image_path?: string | null
+          is_published?: boolean
+          slug: string
+          title: string
+          updated_at?: string
+        }
+        Update: {
+          category?: string
+          created_at?: string
+          description?: string
+          display_order?: number
+          external_url?: string | null
+          id?: string
+          image_path?: string | null
+          is_published?: boolean
+          slug?: string
+          title?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      skills: {
+        Row: {
+          category: string
+          created_at: string
+          display_order: number
+          id: string
+          is_published: boolean
+          kind: string
+          name: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          category: string
+          created_at?: string
+          display_order?: number
+          id?: string
+          is_published?: boolean
+          kind: string
+          name: string
+          updated_at?: string
+        }
+        Update: {
+          category?: string
+          created_at?: string
+          display_order?: number
+          id?: string
+          is_published?: boolean
+          kind?: string
+          name?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      visitor_analytics: {
+        Row: {
+          device_category: string
+          event_type: string
+          id: string
+          occurred_at: string
+          page_path: string
+          referrer_host: string | null
+          visit_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          device_category?: string
+          event_type: string
+          id?: string
+          occurred_at?: string
+          page_path: string
+          referrer_host?: string | null
+          visit_id: string
+        }
+        Update: {
+          device_category?: string
+          event_type?: string
+          id?: string
+          occurred_at?: string
+          page_path?: string
+          referrer_host?: string | null
+          visit_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
