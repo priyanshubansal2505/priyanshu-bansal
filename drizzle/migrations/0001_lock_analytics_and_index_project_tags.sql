@@ -1,0 +1,2 @@
+CREATE POLICY "Visitor analytics is private" ON public.visitor_analytics FOR ALL TO anon, authenticated USING (false) WITH CHECK (false);
+CREATE INDEX project_skills_skill_id_idx ON public.project_skills (skill_id);

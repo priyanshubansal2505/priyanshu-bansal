@@ -1,37 +1,13 @@
-import { ExternalLink } from "lucide-react";
-
-const projects = [
-  {
-    title: "Social Media Campaign – Geeta University",
-    category: "Digital Marketing",
-    description:
-      "Designed and executed a multi-platform social media campaign for university events, increasing engagement by 40% across Instagram and LinkedIn.",
-    tags: ["Canva", "Instagram", "Content Strategy"],
-  },
-  {
-    title: "AI-Powered Content Series",
-    category: "Generative AI",
-    description:
-      "Developed a series of AI-generated marketing creatives using prompt engineering techniques, reducing content production time by 60%.",
-    tags: ["ChatGPT", "Midjourney", "Prompt Engineering"],
-  },
-  {
-    title: "Brand Identity – Student Club",
-    category: "Graphic Design",
-    description:
-      "Created a complete brand identity system including logo, colour palette, and social templates for a campus student organization.",
-    tags: ["Canva", "Branding", "Visual Identity"],
-  },
-  {
-    title: "Internshala Campus Outreach",
-    category: "Marketing",
-    description:
-      "Led campus-level outreach campaigns through email and WhatsApp, ranking among the top 4,000 ambassadors out of 21,000+ nationwide.",
-    tags: ["Email Marketing", "WhatsApp", "Analytics"],
-  },
-];
+import { useQuery } from "@tanstack/react-query";
+import { fallbackProjects, fetchPortfolioProjects } from "@/lib/portfolio-data";
 
 const PortfolioSection = () => {
+  const { data: projects = fallbackProjects } = useQuery({
+    queryKey: ["portfolio-projects"],
+    queryFn: fetchPortfolioProjects,
+    initialData: fallbackProjects,
+  });
+
   return (
     <section id="portfolio" className="py-24 scroll-mt-14">
       <div className="container max-w-4xl mx-auto px-6">
@@ -40,9 +16,9 @@ const PortfolioSection = () => {
           A selection of projects showcasing my work in digital marketing, graphic design, and AI-driven content creation.
         </p>
         <div className="grid sm:grid-cols-2 gap-6">
-          {projects.map((project, i) => (
+          {projects.map((project) => (
             <div
-              key={i}
+              key={project.title}
               className="group border border-border rounded-lg p-6 hover:border-foreground/20 transition-colors"
             >
               <p className="text-xs font-medium tracking-widest uppercase text-muted-foreground mb-3">

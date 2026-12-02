@@ -8,6 +8,13 @@
       "when": 1796122381482,
       "tag": "0000_create_portfolio_backend",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796204254887,
+      "tag": "0001_lock_analytics_and_index_project_tags",
+      "breakpoints": true
     }
   ]
 }
